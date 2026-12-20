@@ -17,9 +17,11 @@ I’m a B.Tech Computer Science and Engineering student at Arya College of Engin
 
 ## Selected work
 
-- [Enterprise Task & Leave Management System](https://dayanshu-portfolio.netlify.app/case-studies/task-leave.html) — Enterprise PHP and Laravel project case study.
+- [Enterprise Task & Leave Management System](https://github.com/Dayanshu0001/enterprise-task-leave-case-study) — PHP and Laravel project case study.
 - [Shifra – AI Voice Assistant (Team V-Verse)](https://github.com/Dayanshu0001/V-verse-Ai-Model-) — Browser-based JavaScript voice assistant.
-- [Travel Application UI/UX](https://dayanshu-portfolio.netlify.app/uiux.html) — Research, wireframes and interactive prototypes.
+- [Travel Application UI/UX](https://github.com/Dayanshu0001/travel-uiux-case-study) — Research, wireframes and interactive prototypes.
+- [NGO Connect](https://github.com/Dayanshu0001/ngo-connect-case-study) — Mobile interface design concept.
+- [Inventory Management](https://github.com/Dayanshu0001/inventory-management-case-study) — Dashboard design concept.
 - [Personal portfolio](https://dayanshu-portfolio.netlify.app/) — Experience, projects and design case studies.
 
 ## Connect
