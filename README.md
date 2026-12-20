@@ -4,20 +4,23 @@ I’m a B.Tech Computer Science and Engineering student at Arya College of Engin
 
 ## Experience
 
-- **Junior Software Engineer Intern, Quarks** — Worked on PHP projects.
-- **UI/UX Design Intern, Cognifyz Technologies** — Gained hands-on experience with wireframes and prototypes.
-- **Salesforce Internship, TechForce** — Explored Salesforce development and customization.
+- **Junior Software Engineer (Intern), Quarks** — Worked on PHP projects.
+- **UI/UX Design Intern, Cognifyz Technologies** — Created wireframes and prototypes.
+- **Salesforce Programming Architect, TechForce** — Explored Salesforce development and customization.
+- **Data Science and Machine Learning Training, Grras Solutions (P) Ltd** — Completed training with distinction.
 
 ## Skills and interests
 
-- **Programming:** PHP, Python, C, C++, Java
-- **Design:** UI/UX, Figma, wireframing and prototyping
-- **Interests:** Software engineering and cybersecurity
+- **Programming** — PHP, Python, C, C++, Java, JavaScript and SQL
+- **Design** — UI/UX, Figma, wireframing and prototyping
+- **Interests** — Software engineering and cybersecurity
 
-## Projects
+## Selected work
 
-- [Personal portfolio](https://dayanshu-portfolio.netlify.app/)
-- [V-verse-Ai-Model-](https://github.com/Dayanshu0001/V-verse-Ai-Model-) — JavaScript project
+- [Enterprise Task & Leave Management System](https://dayanshu-portfolio.netlify.app/case-studies/task-leave.html) — Enterprise PHP and Laravel project case study.
+- [Shifra – AI Voice Assistant (Team V-Verse)](https://github.com/Dayanshu0001/V-verse-Ai-Model-) — Browser-based JavaScript voice assistant.
+- [Travel Application UI/UX](https://dayanshu-portfolio.netlify.app/uiux.html) — Research, wireframes and interactive prototypes.
+- [Personal portfolio](https://dayanshu-portfolio.netlify.app/) — Experience, projects and design case studies.
 
 ## Connect
 
