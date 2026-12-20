@@ -1,59 +1,24 @@
-<h1 align="center">Hi 👋, I'm Dayanshu Sharma</h1>
-<h3 align="center">A passionate Software Engineer from India, Aspiring Ethical Hacker And UI/UX Design Learner .</h3>
+# Hi, I’m Dayanshu Sharma
 
-<div> 
-  <img align="right" src="https://github.com/Dayanshu0001/Dayanshu0001/blob/main/tenor.gif" alt="Ethical Hacking" width="400" />
-</div>
+I’m a B.Tech Computer Science and Engineering student at Arya College of Engineering and IT, interested in software engineering, cybersecurity and UI/UX design.
 
-<div>
-  <img src="https://preview.redd.it/7hvs58an33e41.gif?width=640&crop=smart&auto=webp&s=bba6a9d260030eb6cae26c6147ca7238fb5de965" alt="Ethical Hacking" width="400" />
-</div>
+## Experience
 
-- 🔭 I’m currently working on **INNOVATIVE SERVICES**  
-- 🌱 I’m interested in **Designing with UI/UX and Cyber Security.**  
-- 📫 How to reach me **Sharmadayanshu2005@gmail.com**
+- **Junior Software Engineer Intern, Quarks** — Worked on PHP projects.
+- **UI/UX Design Intern, Cognifyz Technologies** — Gained hands-on experience with wireframes and prototypes.
+- **Salesforce Internship, TechForce** — Explored Salesforce development and customization.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://linkedin.com/in/dayanshu sharma" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="dayanshu sharma" height="30" width="40" />
-  </a>
-</p>
+## Skills and interests
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  </a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="figma" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  </a>
-  <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/>
-  </a>
-</p>
+- **Programming:** PHP, Python, C, C++, Java
+- **Design:** UI/UX, Figma, wireframing and prototyping
+- **Interests:** Software engineering and cybersecurity
 
-<p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=dayanshu0001&show_icons=true&locale=en&layout=compact" alt="dayanshu0001" />
-</p>
+## Projects
+
+- [Personal portfolio](https://dayanshu-portfolio.netlify.app/)
+- [V-verse-Ai-Model-](https://github.com/Dayanshu0001/V-verse-Ai-Model-) — JavaScript project
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/dayanshu0001/) · [Portfolio](https://dayanshu-portfolio.netlify.app/)
